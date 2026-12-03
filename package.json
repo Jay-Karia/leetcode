@@ -72,6 +72,7 @@
     "1111": "nodemon -e ts -w . -x tsx 1111-max-depth-of-two-strings/1111-max-depth-of-two-strings.ts",
     "1201": "nodemon -e ts -w . -x tsx 1201-ugly-number-iii/1201-ugly-number-iii.ts",
     "1202": "nodemon -e ts -w . -x tsx 1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.ts",
+    "1203": "nodemon -e ts -w . -x 1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.ts",
     "1254": "nodemon -e ts -w . -x tsx 1254-number-of-closed-islands/1254-number-of-closed-islands.ts",
     "1352": "nodemon -e ts -w . -x tsx 1352-product-of-the-last-k-numbers/1352-product-of-the-last-k-numbers.ts",
     "1357": "nodemon -e ts -w . -x tsx 1357-apply-discounts-on-every-n-products/1357-apply-discounts-on-every-n-products.ts",
