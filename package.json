@@ -138,6 +138,7 @@
     "3841": "nodemon -e ts -w . -x tsx 3841-palendromic-path-queries-in-tree/3841-palendromic-path-queries-in-tree.ts",
     "3863": "nodemon -e ts -w . -x tsx 3863-min-operations-to-sort-string/3863-min-operations-to-sort-string.ts",
     "3882": "nodemon -e ts -w . -x tsx 3882-min-xor-path-in-grid/3882-min-xor-path-in-grid.ts",
+    "3884": "nodemon -e ts -w . -x tsx 3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.ts",
     "3886": "nodemon -e ts -w . -x tsx 3886-sum-of-sortable-integers/3886-sum-of-sortable-integers.ts",
     "3934": "nodemon -e ts -w . -x tsx 3934-smallest-unique-subarray/3934-smallest-unique-subarray.ts",
     "3942": "nodemon -e ts -w . -x tsx 3942-min-operations-to-sort-an-array/3942-min-operations-to-sort-an-array.ts",
