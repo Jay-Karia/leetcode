@@ -92,6 +92,7 @@
     "2076": "nodemon -e ts -w . -x tsx 2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.ts",
     "2097": "nodemon -e ts -w . -x tsx 2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.ts",
     "2081": "nodemon -e ts -w . -x tsx 2081-sum-of-k-mirror-numbers/2081-sum-of-k-mirror-numbers.ts",
+    "2086": "nodemon -e ts -w . -x tsx 2086-min-number-of-food-buckets-to-feed-the-hamsters/2086-min-number-of-food-buckets-to-feed-the-hamsters.ts",
     "2089": "nodemon -e ts -w . -x tsx 2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.ts",
     "2124": "nodemon -e ts -w . -x tsx 2124-check-if-all-a-appears-before-all-b/2124-check-if-all-a-appears-before-all-b.ts",
     "2138": "nodemon -e ts -w . -x tsx 2138-divide-string-into-groups/2138-divide-string-into-groups.ts",
