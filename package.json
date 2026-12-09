@@ -45,6 +45,7 @@
     "179": "nodemon -e ts -w . -x tsx 179-largest-number/179-largest-number.ts",
     "198": "nodemon -e ts -w . -x tsx 198-house-robber/198-house-robber.ts",
     "213": "nodemon -e ts -w . -x tsx 213-house-robber-II/213-house-robber-II.ts",
+    "217": "nodemon -e ts -w . -x tsx 217-contains-duplicate/217-contains-duplicate.ts",
     "231": "nodemon -e ts -w . -x tsx 231-power-of-two/231-power-of-two.ts",
     "233": "nodemon -e ts -w . -x tsx 233-number-of-digit-one/233-number-of-digit-one.ts",
     "242": "nodemon -e ts -w . -x tsx 242-valid-anagram/242-valid-anagram.ts",
