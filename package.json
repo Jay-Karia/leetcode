@@ -53,6 +53,7 @@
     "263": "nodemon -e ts -w . -x tsx 263-ugly-number/263-ugly-number.ts",
     "264": "nodemon -e ts -w . -x tsx 264-ugly-number-II/264-ugly-number-II.ts",
     "268": "nodemon -e ts -w . -x tsx 268-missing-numbers/268-missing-numbers.ts",
+    "290": "nodemon -e ts -w . -x tsx 290-word-pattern/290-word-pattern.ts",
     "301": "nodemon -e ts -w . -x tsx 301-remove-invalid-parenthesis/301-remove-invalid-parenthesis.ts",
     "315": "nodemon -e ts -w . -x tsx 315-count-smaller-number/315-count-smaller-number.ts",
     "338": "nodemon -e ts -w . -x tsx 338-counting-bits/338-counting-bits.ts",
