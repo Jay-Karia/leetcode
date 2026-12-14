@@ -56,6 +56,7 @@
     "290": "nodemon -e ts -w . -x tsx 290-word-pattern/290-word-pattern.ts",
     "301": "nodemon -e ts -w . -x tsx 301-remove-invalid-parenthesis/301-remove-invalid-parenthesis.ts",
     "315": "nodemon -e ts -w . -x tsx 315-count-smaller-number/315-count-smaller-number.ts",
+    "326": "nodemon -e ts -w . -x tsx 326-power-of-three/326-power-of-three.ts",
     "338": "nodemon -e ts -w . -x tsx 338-counting-bits/338-counting-bits.ts",
     "367": "nodemon -e ts -w . -x tsx 367-valid-perfect-square/367-valid-perfect-square.ts",
     "368": "nodemon -e ts -w . -x tsx 368-largest-divisible-subset/368-largest-divisible-subset.ts",
