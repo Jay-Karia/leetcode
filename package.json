@@ -62,6 +62,7 @@
     "367": "nodemon -e ts -w . -x tsx 367-valid-perfect-square/367-valid-perfect-square.ts",
     "368": "nodemon -e ts -w . -x tsx 368-largest-divisible-subset/368-largest-divisible-subset.ts",
     "383": "nodemon -e ts -w . -x tsx 383-ransom-note/383-ransom-note.ts",
+    "389": "nodemon -e ts -w . -x tsx 389-find-the-difference/389-find-the-difference.ts",
     "392": "nodemon -e ts -w . -x tsx 392-is-subsequence/392-is-subsequence.ts",
     "416": "nodemon -e ts -w . -x tsx 416-partition-equal-sum/416-partition-equal-sum.ts",
     "453": "nodemon -e ts -w . -x tsx 453-min-moves-to-equal-sum-elements/453-min-moves-to-equal-sum-elements.ts",
