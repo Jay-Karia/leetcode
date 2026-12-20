@@ -70,6 +70,7 @@
     "461": "nodemon -e ts -w . -x tsx 461-hamming-distance/461-hamming-distance.ts",
     "462": "nodemon -e ts -w . -x tsx 462-minimum-moves-to-equal-array-elements-ii/462-minimum-moves-to-equal-array-elements-ii.ts",
     "509": "nodemon -e ts -w . -x tsx 509-fib-number/509-fib-number.ts",
+    "520": "nodemon -e ts -w . -x tsx 520-detect-capital/520-detect-capital.ts",
     "564": "nodemon -e ts -w . -x tsx 564-closest-palindrome/564-closest-palindrome.ts",
     "605": "nodemon -e ts -w . -x tsx 605-can-place-flowers/605-can-place-flowers.ts",
     "645": "nodemon -e ts -w . -x tsx 645-set-mismatch/645-set-mismatch.ts",
