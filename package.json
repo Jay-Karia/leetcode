@@ -81,6 +81,7 @@
     "796": "nodemon -e ts -w . -x tsx 796-rotate-string/796-rotate-string.ts",
     "856": "nodemon -e ts -w . -x tsx 856-score-of-parenthesis/856-score-of-parenthesis.ts",
     "878": "nodemon -e ts -w . -x tsx 878-n-magical-number/878-n-magical-number.ts",
+    "917": "nodemon -e ts -w . -x tsx 917-reverse-only-letters/917-reverse-only-letters.ts",
     "921": "nodemon -e ts -w . -x tsx 921-min-add-to-make-parenthesis-valid/921-min-add-to-make-parenthesis-valid",
     "1021": "nodemon -e ts -w . -x tsx 1021-remove-outer-parenthesis/1021-remove-outer-parenthesis.ts",
     "1096": "nodemon -e ts -w . -x tsx 1096-brace-expansion-ii/1096-brace-expansion-ii.ts",
