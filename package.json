@@ -64,6 +64,7 @@
     "383": "nodemon -e ts -w . -x tsx 383-ransom-note/383-ransom-note.ts",
     "389": "nodemon -e ts -w . -x tsx 389-find-the-difference/389-find-the-difference.ts",
     "392": "nodemon -e ts -w . -x tsx 392-is-subsequence/392-is-subsequence.ts",
+    "414": "nodemon -e ts -w . -x tsx 414-third-max-num/414-third-max-num.ts",
     "416": "nodemon -e ts -w . -x tsx 416-partition-equal-sum/416-partition-equal-sum.ts",
     "453": "nodemon -e ts -w . -x tsx 453-min-moves-to-equal-sum-elements/453-min-moves-to-equal-sum-elements.ts",
     "459": "nodemon -e ts -w . -x tsx 459-repeated-substring/459-repeated-substring.ts",
