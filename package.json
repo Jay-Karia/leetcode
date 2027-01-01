@@ -107,6 +107,7 @@
     "1524": "nodemon -e ts -w . -x tsx 1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.ts",
     "1541": "nodemon -e ts -w . -x tsx 1541-min-insertions-to-balance-parenthesis/1541-min-insertions-to-balance-parenthesis.ts",
     "1569": "nodemon -e ts -w . -x tsx 1569-number-of-ways-to-order-array-to-get-same-bst/1569-number-of-ways-to-order-array-to-get-same-bst.ts",
+    "1588": "nodemon -e ts -w . -x tsx 1588-sum-of-all-odd-len-subarrays/1588-sum-of-all-odd-len-subarrays.ts",
     "1606": "nodemon -e ts -w . -x tsx 1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.ts",
     "1614": "nodemon -e ts -w . -x tsx 1614-max-nest-depth/1614-max-nest-depth.ts",
     "1658": "nodemon -e ts -w . -x tsx  1658-minimum-operations-to-reduce-x-to-zero/1658-minimum-operations-to-reduce-x-to-zero.ts",
